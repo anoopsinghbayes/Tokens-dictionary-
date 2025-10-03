@@ -1,0 +1,246 @@
+{
+  "color": {
+    "blue": {
+      "50": {
+        "value": "#e6f7ff"
+      },
+      "100": {
+        "value": "#bfeafe"
+      },
+      "200": {
+        "value": "#80d5fe"
+      },
+      "300": {
+        "value": "#40bffd"
+      },
+      "400": {
+        "value": "#00aafc"
+      },
+      "500": {
+        "value": "#007dba"
+      },
+      "600": {
+        "value": "#005f8d"
+      },
+      "700": {
+        "value": "#004161"
+      },
+      "800": {
+        "value": "#002334"
+      },
+      "900": {
+        "value": "#00141e"
+      },
+      "A100": {
+        "value": "#66e2ff"
+      },
+      "A200": {
+        "value": "#00d0ff"
+      },
+      "A300": {
+        "value": "#00aee8"
+      },
+      "A400": {
+        "value": "#0288cc"
+      },
+      "contrast": {
+        "50": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "100": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "200": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "300": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "400": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "500": {
+          "value": "{color.primary.text.white.value}"
+        },
+        "600": {
+          "value": "{color.primary.text.white.value}"
+        },
+        "700": {
+          "value": "{color.primary.text.white.value}"
+        },
+        "800": {
+          "value": "{color.primary.text.white.value}"
+        },
+        "900": {
+          "value": "{color.primary.text.white.value}"
+        },
+        "A100": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "A200": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "A300": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "A400": {
+          "value": "{color.primary.text.white.value}"
+        }
+      }
+    },
+    "yellow": {
+      "100": {
+        "value": "#fedb00"
+      },
+      "500": {
+        "value": "#fedb00"
+      },
+      "700": {
+        "value": "#fedb00"
+      },
+      "contrast": {
+        "100": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "500": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "700": {
+          "value": "{color.primary.text.black.value}"
+        }
+      }
+    },
+    "green": {
+      "100": {
+        "value": "#caffc6"
+      },
+      "400": {
+        "value": "#00eb21"
+      },
+      "500": {
+        "value": "#17b730"
+      },
+      "700": {
+        "value": "#02590f"
+      },
+      "contrast": {
+        "100": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "400": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "500": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "700": {
+          "value": "{color.primary.text.white.value}"
+        }
+      }
+    },
+    "red": {
+      "100": {
+        "value": "#f9d6d6"
+      },
+      "400": {
+        "value": "#ff0d37"
+      },
+      "500": {
+        "value": "#cc2d24"
+      },
+      "700": {
+        "value": "#8e1a13"
+      },
+      "contrast": {
+        "100": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "400": {
+          "value": "{color.primary.text.white.value}"
+        },
+        "500": {
+          "value": "{color.primary.text.white.value}"
+        },
+        "700": {
+          "value": "{color.primary.text.white.value}"
+        }
+      }
+    },
+    "orange": {
+      "100": {
+        "value": "#ffe5d3"
+      },
+      "500": {
+        "value": "#ff770f"
+      },
+      "700": {
+        "value": "#b24f03"
+      },
+      "contrast": {
+        "100": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "500": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "700": {
+          "value": "{color.primary.text.white.value}"
+        }
+      }
+    },
+    "azure": {
+      "100": {
+        "value": "#dbf2fc"
+      },
+      "500": {
+        "value": "#009eed"
+      },
+      "700": {
+        "value": "#005a87"
+      },
+      "contrast": {
+        "100": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "500": {
+          "value": "{color.primary.text.black.value}"
+        },
+        "700": {
+          "value": "{color.primary.text.white.value}"
+        }
+      }
+    },
+    "grey": {
+      "50": {
+        "value": "#ffffff"
+      },
+      "100": {
+        "value": "#f9f9f9"
+      },
+      "200": {
+        "value": "#efefef"
+      },
+      "300": {
+        "value": "#c9c9c9"
+      },
+      "400": {
+        "value": "#b7b7b7"
+      },
+      "500": {
+        "value": "#939393"
+      },
+      "600": {
+        "value": "#5c5c5c"
+      },
+      "700": {
+        "value": "#252525"
+      },
+      "800": {
+        "value": "#131313"
+      },
+      "900": {
+        "value": "#000000"
+      }
+    }
+  }
+}

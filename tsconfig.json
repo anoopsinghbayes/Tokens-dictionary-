@@ -1,0 +1,23 @@
+{
+  "files": [],
+  "include": ["src/**/*"],
+  "compilerOptions": {
+    "target": "es2015",
+    "declaration": true,
+    "declarationMap": true,
+    "inlineSources": true,
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "noFallthroughCasesInSwitch": true,
+    "allowUnreachableCode": false,
+    "allowUnusedLabels": false,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": "../src",
+    "outDir": "../dist"
+  },
+  "types": [],
+  "typeRoots": ["../node_modules/@types/node"],
+  "lib": ["dom", "es2018"]
+}

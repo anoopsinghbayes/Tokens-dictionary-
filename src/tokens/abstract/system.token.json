@@ -1,0 +1,79 @@
+{
+  "color": {
+    "background": {
+      "1": {
+        "value": "{color.neutral.50.value}",
+        "darkValue": "{color.neutral.800.value}",
+        "hcValue": "{color.neutral.900.value}",
+        "meta": {
+          "role": "Used for most main backgrounds or surfaces"
+        }
+      },
+      "2": {
+        "value": "{color.neutral.100.value}",
+        "darkValue": "{color.neutral.700.value}",
+        "hcValue": "{color.neutral.900.value}",
+        "meta": {
+          "role": "Used for slight background variation"
+        }
+      },
+      "3": {
+        "value": "{color.neutral.200.value}",
+        "darkValue": "{color.neutral.600.value}",
+        "hcValue": "{color.neutral.900.value}",
+        "meta": {
+          "role": "Used to differentiate content"
+        }
+      }
+    },
+    "border": {
+      "1": {
+        "value": "{color.neutral.300.value}",
+        "darkValue": "{color.neutral.600.value}",
+        "hcValue": "{color.neutral.50.value}",
+        "meta": {
+          "role": "Used for most borders",
+          "supportedUse": "background-1, -2, -3"
+        }
+      },
+      "2": {
+        "value": "{color.neutral.200.value}",
+        "darkValue": "{color.neutral.700.value}",
+        "hcValue": "{color.neutral.50.value}",
+        "meta": {
+          "role": "Used for borders with less emphasis",
+          "supportedUse": "background-1 only"
+        }
+      }
+    },
+    "text": {
+      "1": {
+        "value": "{color.primary.text.black.value}",
+        "darkValue": "{color.primary.text.white.value}",
+        "hcValue": "{color.primary.text.white.value}",
+        "meta": {
+          "role": "Used for most text",
+          "supportedUse": "background-1, -2, -3"
+        }
+      },
+      "2": {
+        "value": "{color.secondary.text.black.value}",
+        "darkValue": "{color.secondary.text.white.value}",
+        "hcValue": "{color.secondary.text.white.value}",
+        "meta": {
+          "role": "Used for text with less emphasis",
+          "supportedUse": "background-1, -2, -3"
+        }
+      },
+      "3": {
+        "value": "{color.neutral.900.value}, 0.2",
+        "darkValue": "{color.neutral.400.value}",
+        "hcValue": "{color.neutral.400.value}",
+        "meta": {
+          "role": "Used sparingly for subtle text",
+          "supportedUse": "background-1 only"
+        }
+      }
+    }
+  }
+}

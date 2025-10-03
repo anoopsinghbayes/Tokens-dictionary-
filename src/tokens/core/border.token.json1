@@ -1,0 +1,37 @@
+{
+  "border": {
+    "size": {
+      "0": {
+        "value": "none"
+      },
+      "1px": {
+        "value": "1px"
+      },
+      "2px": {
+        "value": "2px"
+      }
+    },
+    "radius": {
+      "rounded": {
+        "default": {
+          "value": "{size.1.value}"
+        },
+        "sm": {
+          "value": "0.1875rem"
+        },
+        "lg": {
+          "value": "0.5625rem"
+        },
+        "0": {
+          "value": "0px"
+        }
+      },
+      "circle": {
+        "value": "50%"
+      },
+      "pill": {
+        "value": "50rem"
+      }
+    }
+  }
+}

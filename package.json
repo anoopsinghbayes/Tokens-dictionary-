@@ -1,0 +1,20 @@
+{
+  "name": "node-starter",
+  "private": true,
+  "files": ["dist", "CHANGELOG.md"],
+  "scripts": {
+    "start": "npm run build",
+    "setup": "npm run build",
+    "build": "ts-node build.ts",
+    "build:watch": "npm run build && chokidar  \"./src/lib/tokens/**/*.json\" -c \"npm run build\"",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "echo \"No Lint"
+  },
+  "devDependencies": {
+    "fs-extra": "*",
+    "style-dictionary": "^3.7.2",
+    "style-dictionary-utils": "^1.1.2",
+    "traverse": "^0.6.8",
+    "ts-node": "^10.9.2"
+  }
+}

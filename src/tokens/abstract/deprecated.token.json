@@ -1,0 +1,453 @@
+{
+  "color": {
+    "foreground": {
+      "primary-text": {
+        "value": "{color.primary.500.value}",
+        "darkValue": "{color.primary.700.value}",
+        "hcValue": "{color.primary.300.value}"
+      },
+      "platform-sidebar-text": {
+        "value": "{color.primary.500.value}",
+        "darkValue": "{color.neutral.50.value}",
+        "hcValue": "{color.primary.300.value}"
+      },
+      "hover": {
+        "value": "{color.primary.600.value}",
+        "darkValue": "{color.primary.A100.value}",
+        "hcValue": "{color.accent.100.value}"
+      },
+      "table-row-active-text": {
+        "value": "{color.primary.contrast.50.value}",
+        "darkValue": "{color.primary.contrast.A100.value}",
+        "hcValue": "{color.primary.text.black.value}"
+      },
+      "logo-text": {
+        "value": "#157eba",
+        "darkValue": "{color.neutral.50.value}",
+        "hcValue": "{color.neutral.50.value}"
+      },
+      "error-message": {
+        "value": "{color.error.500.value}",
+        "darkValue": "{color.error.100.value}",
+        "hcValue": "{color.error.400.value}"
+      },
+      "divider": {
+        "value": "{color.neutral.200.value}",
+        "darkValue": "{color.neutral.700.value}",
+        "hcValue": "{color.neutral.50.value}"
+      },
+      "border-base": {
+        "value": "{color.neutral.300.value}",
+        "darkValue": "{color.neutral.600.value}",
+        "hcValue": "{color.neutral.50.value}"
+      },
+      "placeholder-text": {
+        "value": "{color.neutral.500.value}",
+        "darkValue": "{color.neutral.500.value}",
+        "hcValue": "{color.neutral.300.value}"
+      },
+      "label": {
+        "value": "{color.neutral.600.value}",
+        "darkValue": "{color.secondary.text.white.value}",
+        "hcValue": "{color.neutral.50.value}"
+      },
+      "icon": {
+        "value": "{color.neutral.600.value}",
+        "darkValue": "{color.neutral.50.value}",
+        "hcValue": "{color.primary.300.value}"
+      },
+      "scrollbar-hover": {
+        "value": "{color.neutral.600.value}",
+        "darkValue": "{color.neutral.600.value}",
+        "hcValue": "{color.neutral.300.value}"
+      },
+      "base": {
+        "value": "{color.primary.text.black.value}",
+        "darkValue": "{color.primary.text.white.value}",
+        "hcValue": "{color.primary.text.black.value}"
+      },
+      "disabled-text": {
+        "value": "rgba(0, 0, 0, 0.2)",
+        "darkValue": "{color.neutral.400.value}",
+        "hcValue": "{color.neutral.400.value}"
+      },
+      "secondary-text": {
+        "value": "{color.secondary.text.black.value}",
+        "darkValue": "{color.secondary.text.white.value}",
+        "hcValue": "{color.secondary.text.white.value}"
+      },
+      "table-row-hover-text": {
+        "value": "{color.primary.text.black.value}",
+        "darkValue": "{color.neutral.50.value}",
+        "hcValue": "{color.neutral.900.value}"
+      }
+    },
+    "background": {
+      "table-row-hover": {
+        "value": "{color.primary.100.value}",
+        "darkValue": "{color.primary.800.value}",
+        "hcValue": "{color.accent.100.value}"
+      },
+      "table-row-active": {
+        "value": "{color.primary.500.value}, 0.2",
+        "darkValue": "{color.primary.A100.value}",
+        "hcValue": "{color.primary.A100.value}"
+      },
+      "badge": {
+        "value": "{color.error.500.value}",
+        "darkValue": "{color.error.500.value}",
+        "hcValue": "{color.neutral.900.value}"
+      },
+      "slider-handle": {
+        "value": "{color.neutral.50.value}",
+        "darkValue": "{color.neutral.50.value}",
+        "hcValue": "{color.neutral.50.value}"
+      },
+      "switch-slider": {
+        "value": "{color.neutral.50.value}",
+        "darkValue": "{color.neutral.50.value}",
+        "hcValue": "{color.neutral.50.value}"
+      },
+      "base": {
+        "value": "{color.neutral.50.value}",
+        "darkValue": "{color.neutral.800.value}",
+        "hcValue": "{color.neutral.900.value}"
+      },
+      "overflow-panel": {
+        "value": "{color.neutral.50.value}",
+        "darkValue": "{color.neutral.800.value}",
+        "hcValue": "{color.neutral.900.value}"
+      },
+      "light-accordion": {
+        "value": "{color.neutral.50.value}",
+        "darkValue": "{color.neutral.900.value}",
+        "hcValue": "{color.neutral.900.value}"
+      },
+      "platform-sidebar": {
+        "value": "{color.neutral.100.value}",
+        "darkValue": "{color.neutral.700.value}",
+        "hcValue": "{color.neutral.400.value}"
+      },
+      "app-docs": {
+        "value": "{color.neutral.100.value}",
+        "darkValue": "{color.neutral.700.value}",
+        "hcValue": "{color.neutral.900.value}"
+      },
+      "progress-bar": {
+        "value": "{color.neutral.100.value}",
+        "darkValue": "{color.neutral.700.value}",
+        "hcValue": "{color.neutral.400.value}"
+      },
+      "disabled": {
+        "value": "{color.neutral.100.value}",
+        "darkValue": "{color.neutral.700.value}",
+        "hcValue": "{color.neutral.800.value}"
+      },
+      "chip": {
+        "value": "{color.neutral.200.value}",
+        "darkValue": "{color.neutral.600.value}",
+        "hcValue": "{color.neutral.300.value}"
+      },
+      "table-row": {
+        "value": "{color.neutral.200.value}",
+        "darkValue": "{color.neutral.700.value}",
+        "hcValue": "{color.neutral.900.value}"
+      },
+      "select-button": {
+        "value": "{color.neutral.200.value}",
+        "darkValue": "{color.neutral.800.value}",
+        "hcValue": "{color.neutral.900.value}"
+      },
+      "slider-track": {
+        "value": "{color.neutral.400.value}",
+        "darkValue": "{color.neutral.200.value}",
+        "hcValue": "{color.neutral.400.value}"
+      },
+      "scrollbar": {
+        "value": "{color.neutral.500.value}",
+        "darkValue": "{color.neutral.500.value}",
+        "hcValue": "{color.neutral.400.value}"
+      },
+      "slider": {
+        "value": "{color.neutral.500.value}",
+        "darkValue": "{color.neutral.500.value}",
+        "hcValue": "{color.primary.A100.value}"
+      },
+      "selected-button": {
+        "value": "{color.neutral.500.value}",
+        "darkValue": "{color.neutral.600.value}",
+        "hcValue": "{color.primary.300.value}"
+      },
+      "switch": {
+        "value": "{color.neutral.800.value}",
+        "darkValue": "{color.neutral.600.value}",
+        "hcValue": "{color.neutral.900.value}"
+      },
+      "overlay-mask": {
+        "value": "{color.neutral.900.value}",
+        "darkValue": "{color.neutral.900.value}",
+        "hcValue": "{color.neutral.900.value}"
+      },
+      "light-accordion-header": {
+        "value": "transparent",
+        "darkValue": "transparent",
+        "hcValue": "transparent"
+      }
+    },
+    "surface": {
+      "base": {
+        "background": {
+          "value": "{color.neutral.100.value}",
+          "darkValue": "{color.neutral.700.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "comment": "Background token for Surface-Base",
+          "jds": {
+            "comment": "Main surface for application background",
+            "usedIn": ["Application background"]
+          }
+        }
+      },
+      "primary": {
+        "background": {
+          "value": "{color.neutral.50.value}",
+          "darkValue": "{color.neutral.800.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "comment": "Background token for Surface-Primary",
+          "jds": {
+            "comment": "Main surface for content",
+            "usedIn": ["Panels", "Cards", "Dialogs", "Sidebars"]
+          }
+        },
+        "border": {
+          "value": "transparent",
+          "darkValue": "{color.neutral.600.value}",
+          "hcValue": "{color.neutral.50.value}",
+          "comment": "Border token for Surface-Primary",
+          "jds": {
+            "comment": "Main surface for content",
+            "usedIn": ["Panels", "Cards", "Dialogs", "Sidebars"]
+          }
+        },
+        "text-on-surface": {
+          "value": "{color.primary.text.black.value}",
+          "darkValue": "{color.primary.text.white.value}",
+          "hcValue": "{color.primary.text.white.value}",
+          "comment": "Color token for text placed on Surface-Primary",
+          "jds": {
+            "comment": "Main surface for content",
+            "usedIn": ["Panels", "Cards", "Dialogs", "Sidebars"]
+          }
+        }
+      },
+      "secondary": {
+        "background": {
+          "value": "{color.neutral.200.value}",
+          "darkValue": "{color.neutral.600.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "comment": "Background token for Surface-Secondary",
+          "jds": {
+            "comment": "Highlight or differentiate content",
+            "usedIn": ["neutral Table rows", "Full Calendar headers"]
+          }
+        },
+        "border": {
+          "value": "{color.neutral.300.value}",
+          "darkValue": "{color.neutral.700.value}",
+          "hcValue": "{color.neutral.50.value}",
+          "comment": "Border token for Surface-Secondary",
+          "jds": {
+            "comment": "Highlight or differentiate content",
+            "usedIn": ["neutral Table rows", "Full Calendar headers"]
+          }
+        },
+        "text-on-surface": {
+          "value": "{color.primary.text.black.value}",
+          "darkValue": "{color.primary.text.white.value}",
+          "hcValue": "{color.primary.text.white.value}",
+          "comment": "Color token for text placed on Surface-Secondary",
+          "jds": {
+            "comment": "Highlight or differentiate content",
+            "usedIn": ["neutral Table rows", "Full Calendar headers"]
+          }
+        }
+      },
+      "tertiary": {
+        "background": {
+          "value": "transparent",
+          "darkValue": "{color.neutral.800.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "comment": "Background token for Surface-Tertiary",
+          "jds": {
+            "comment": "Group content or use a Surface within another without visual conflict",
+            "usedIn": ["Light Accordions"]
+          }
+        },
+        "border": {
+          "value": "{color.neutral.300.value}",
+          "darkValue": "{color.neutral.600.value}",
+          "hcValue": "{color.neutral.50.value}",
+          "comment": "Border token for Surface-Tertiary",
+          "jds": {
+            "comment": "Group content or use a Surface within another without visual conflict",
+            "usedIn": ["Light Accordions"]
+          }
+        },
+        "text-on-surface": {
+          "value": "{color.primary.text.black.value}",
+          "darkValue": "{color.primary.text.white.value}",
+          "hcValue": "{color.primary.text.white.value}",
+          "comment": "Color token for text placed on Surface-Tertiary",
+          "jds": {
+            "comment": "Group content or use a Surface within another without visual conflict",
+            "usedIn": ["Light Accordions"]
+          }
+        }
+      },
+      "error": {
+        "background": {
+          "value": "{color.error.100.value}",
+          "darkValue": "{color.neutral.700.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "comment": "Background token for Surface-Error",
+          "jds": {
+            "comment": "Error messaging and status",
+            "usedIn": ["Error messages", "badges", "toasts"]
+          }
+        },
+        "border": {
+          "value": "{color.error.500.value}",
+          "darkValue": "{color.error.500.value}",
+          "hcValue": "{color.error.400.value}",
+          "comment": "Border token for Surface-Error",
+          "jds": {
+            "comment": "Error messaging and status",
+            "usedIn": ["Error messages", "badges", "toasts"]
+          }
+        },
+        "text-on-surface": {
+          "value": "{color.primary.text.black.value}",
+          "darkValue": "{color.primary.text.white.value}",
+          "hcValue": "{color.neutral.50.value}",
+          "comment": "Color token for text placed on Surface-Error",
+          "jds": {
+            "comment": "Error messaging and status",
+            "usedIn": ["Error messages", "badges", "toasts"]
+          }
+        }
+      },
+      "warn": {
+        "background": {
+          "value": "{color.warn.100.value}",
+          "darkValue": "{color.neutral.700.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "comment": "Background token for Surface-Warning",
+          "jds": {
+            "comment": "Cautionary messaging and status",
+            "usedIn": ["Warning messages", "badges", "toasts"]
+          }
+        },
+        "border": {
+          "value": "{color.warn.500.value}",
+          "darkValue": "{color.warn.500.value}",
+          "hcValue": "{color.warn.500.value}",
+          "comment": "Border token for Surface-Warning",
+          "jds": {
+            "comment": "Cautionary messaging and status",
+            "usedIn": ["Warning messages", "badges", "toasts"]
+          }
+        },
+        "text-on-surface": {
+          "value": "{color.primary.text.black.value}",
+          "darkValue": "{color.primary.text.white.value}",
+          "hcValue": "{color.neutral.50.value}",
+          "comment": "Color token for text placed on Surface-Warning",
+          "jds": {
+            "comment": "Cautionary messaging and status",
+            "usedIn": ["Warning messages", "badges", "toasts"]
+          }
+        }
+      },
+      "success": {
+        "background": {
+          "value": "{color.success.100.value}",
+          "darkValue": "{color.neutral.700.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "comment": "Background token for Surface-Success",
+          "jds": {
+            "comment": "Confirmation messaging and status",
+            "usedIn": ["Success messages", "badges", "toasts"]
+          }
+        },
+        "border": {
+          "value": "{color.success.500.value}",
+          "darkValue": "{color.success.500.value}",
+          "hcValue": "{color.success.400.value}",
+          "comment": "Border token for Surface-Success",
+          "jds": {
+            "comment": "Confirmation messaging and status",
+            "usedIn": ["Success messages", "badges", "toasts"]
+          }
+        },
+        "text-on-surface": {
+          "value": "{color.primary.text.black.value}",
+          "darkValue": "{color.primary.text.white.value}",
+          "hcValue": "{color.neutral.50.value}",
+          "comment": "Color token for text placed on Surface-Success",
+          "jds": {
+            "comment": "Confirmation messaging and status",
+            "usedIn": ["Success messages", "badges", "toasts"]
+          }
+        }
+      },
+      "info": {
+        "background": {
+          "value": "{color.info.100.value}",
+          "darkValue": "{color.neutral.700.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "comment": "Background token for Surface-Info",
+          "jds": {
+            "comment": "Informative messaging and status",
+            "usedIn": ["Info messages", "badges", "toasts"]
+          }
+        },
+        "border": {
+          "value": "{color.info.500.value}",
+          "darkValue": "{color.info.500.value}",
+          "hcValue": "{color.info.500.value}",
+          "comment": "Border token for Surface-Info",
+          "jds": {
+            "comment": "Informative messaging and status",
+            "usedIn": ["Info messages", "badges", "toasts"]
+          }
+        },
+        "text-on-surface": {
+          "value": "{color.primary.text.black.value}",
+          "darkValue": "{color.primary.text.white.value}",
+          "hcValue": "{color.neutral.50.value}",
+          "comment": "Color token for text placed on Surface-Info",
+          "jds": {
+            "comment": "Informative messaging and status",
+            "usedIn": ["Info messages", "badges", "toasts"]
+          }
+        }
+      },
+      "contrast": {
+        "background": {
+          "value": "{color.primary.700.value}",
+          "darkValue": "{color.primary.A300.value}",
+          "hcValue": "{color.accent.500.value}"
+        },
+        "border": {
+          "value": "transparent",
+          "darkValue": "transparent",
+          "hcValue": "transparent"
+        },
+        "text-on-surface": {
+          "value": "{color.primary.text.white.value}",
+          "darkValue": "{color.primary.text.black.value}",
+          "hcValue": "{color.primary.text.black.value}"
+        }
+      }
+    }
+  }
+}

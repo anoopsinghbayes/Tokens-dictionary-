@@ -1,0 +1,447 @@
+{
+  "common": {
+    "app-base": {
+      "background-color": {
+        "value": "{color.background.2.value}",
+        "darkValue": "{color.background.2.value}",
+        "hcValue": "{color.background.2.value}",
+        "meta": {
+          "role": "Application background color",
+          "group": "general"
+        }
+      }
+    },
+    "icon-color": {
+      "value": "{color.neutral.600.value}",
+      "darkValue": "{color.neutral.50.value}",
+      "hcValue": "{color.primary.300.value}",
+      "meta": {
+        "role": "Standard color for static icons",
+        "group": "general"
+      }
+    },
+    "link": {
+      "text-color": {
+        "value": "{color.primary.500.value}",
+        "darkValue": "{color.primary.A200.value}",
+        "hcValue": "{color.primary.300.value}",
+        "meta": {
+          "role": "Link text color",
+          "group": "general"
+        }
+      },
+      "hover": {
+        "text-color": {
+          "value": "{color.primary.600.value}",
+          "darkValue": "{color.primary.A100.value}",
+          "hcValue": "{color.accent.100.value}",
+          "meta": {
+            "role": "Link text hover color",
+            "group": "general"
+          }
+        }
+      }
+    },
+    "button": {
+      "background-color": {
+        "value": "{color.primary.500.value}",
+        "darkValue": "{color.primary.A200.value}",
+        "hcValue": "{color.primary.300.value}",
+        "meta": {
+          "role": "Background color for solid buttons",
+          "group": "button"
+        }
+      },
+      "border-color": {
+        "value": "{color.primary.500.value}",
+        "darkValue": "{color.primary.A200.value}",
+        "hcValue": "{color.primary.300.value}",
+        "meta": {
+          "role": "Border color for buttons",
+          "group": "button"
+        }
+      },
+      "text-color": {
+        "value": "{color.primary.text.white.value}",
+        "darkValue": "{color.primary.text.black.value}",
+        "hcValue": "{color.neutral.900.value}",
+        "meta": {
+          "role": "Text color for solid buttons",
+          "group": "button"
+        }
+      },
+      "hover": {
+        "background-color": {
+          "value": "{color.primary.600.value}",
+          "darkValue": "{color.primary.A100.value}",
+          "hcValue": "{color.accent.500.value}",
+          "meta": {
+            "role": "Background hover color for solid buttons",
+            "group": "button"
+          }
+        },
+        "border-color": {
+          "value": "{color.primary.600.value}",
+          "darkValue": "{color.primary.A100.value}",
+          "hcValue": "{color.accent.500.value}",
+          "meta": {
+            "role": "Border hover color for buttons",
+            "group": "button"
+          }
+        },
+        "text-color": {
+          "value": "{color.primary.text.white.value}",
+          "darkValue": "{color.primary.text.black.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "meta": {
+            "role": "Text hover color for solid buttons",
+            "group": "button"
+          }
+        }
+      },
+      "active": {
+        "background-color": {
+          "value": "{color.primary.700.value}",
+          "darkValue": "{color.primary.A300.value}",
+          "hcValue": "{color.primary.A100.value}",
+          "meta": {
+            "role": "Background color for solid buttons when pressed",
+            "group": "button"
+          }
+        },
+        "border-color": {
+          "value": "{color.primary.700.value}",
+          "darkValue": "{color.primary.A300.value}",
+          "hcValue": "{color.primary.A100.value}",
+          "meta": {
+            "role": "Border color for buttons when pressed",
+            "group": "button"
+          }
+        },
+        "text-color": {
+          "value": "{color.primary.text.white.value}",
+          "darkValue": "{color.primary.text.black.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "meta": {
+            "role": "Text color for solid buttons when pressed",
+            "group": "button"
+          }
+        }
+      },
+      "neutral": {
+        "background-color": {
+          "value": "{color.neutral.200.value}",
+          "darkValue": "{color.neutral.800.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "meta": {
+            "role": "Background color for neutral buttons",
+            "group": "button"
+          }
+        },
+        "border-color": {
+          "value": "{color.neutral.300.value}",
+          "darkValue": "{color.neutral.600.value}",
+          "hcValue": "{color.neutral.50.value}",
+          "meta": {
+            "role": "Border color for neutral buttons",
+            "group": "button"
+          }
+        },
+        "text-color": {
+          "value": "{color.neutral.600.value}",
+          "darkValue": "{color.neutral.300.value}",
+          "hcValue": "{color.neutral.50.value}",
+          "meta": {
+            "role": "Text color for neutral buttons",
+            "group": "button"
+          }
+        },
+        "hover": {
+          "background-color": {
+            "value": "{color.primary.600.value}",
+            "darkValue": "{color.primary.A100.value}",
+            "hcValue": "{color.accent.500.value}",
+            "meta": {
+              "role": "Background hover color for neutral buttons",
+              "group": "button"
+            }
+          },
+          "border-color": {
+            "value": "{color.primary.600.value}",
+            "darkValue": "{color.primary.A100.value}",
+            "hcValue": "{color.accent.500.value}",
+            "meta": {
+              "role": "Border hover color for neutral buttons",
+              "group": "button"
+            }
+          },
+          "text-color": {
+            "value": "{color.neutral.50.value}",
+            "darkValue": "{color.neutral.700.value}",
+            "hcValue": "{color.neutral.900.value}",
+            "meta": {
+              "role": "Text hover color for neutral buttons",
+              "group": "button"
+            }
+          }
+        },
+        "active": {
+          "background-color": {
+            "value": "{color.neutral.700.value}",
+            "darkValue": "{color.primary.A300.value}",
+            "hcValue": "{color.primary.A100.value}",
+            "meta": {
+              "role": "Background color for neutral buttons when pressed",
+              "group": "button"
+            }
+          },
+          "border-color": {
+            "value": "{color.primary.700.value}",
+            "darkValue": "{color.primary.A300.value}",
+            "hcValue": "{color.primary.A100.value}",
+            "meta": {
+              "role": "Border active color for neutral buttons",
+              "group": "button"
+            }
+          },
+          "text-color": {
+            "value": "{color.neutral.50.value}",
+            "darkValue": "{color.neutral.700.value}",
+            "hcValue": "{color.neutral.900.value}",
+            "meta": {
+              "role": "Text hover color for neutral buttons",
+              "group": "button"
+            }
+          }
+        }
+      }
+    },
+    "list-item": {
+      "background-color": {
+        "value": "{color.neutral.50.value}",
+        "darkValue": "{color.neutral.700.value}",
+        "hcValue": "{color.neutral.900.value}",
+        "meta": {
+          "role": "List item default background color",
+          "group": "input"
+        }
+      },
+      "text-color": {
+        "value": "{color.text.1.value}",
+        "darkValue": "{color.text.1.value}",
+        "hcValue": "{color.text.1.value}",
+        "meta": {
+          "role": "List item default text color",
+          "group": "input"
+        }
+      },
+      "hover": {
+        "background-color": {
+          "value": "{color.primary.100.value}",
+          "darkValue": "{color.primary.A100.value}",
+          "hcValue": "{color.accent.500.value}",
+          "meta": {
+            "role": "List item hover background color",
+            "group": "input"
+          }
+        },
+        "text-color": {
+          "value": "{color.text.1.value}",
+          "darkValue": "{color.primary.text.black.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "meta": {
+            "role": "List item hover text color",
+            "group": "input"
+          }
+        }
+      },
+      "active": {
+        "background-color": {
+          "value": "{color.primary.100.value}",
+          "darkValue": "{color.primary.A100.value}",
+          "hcValue": "{color.accent.500.value}",
+          "meta": {
+            "role": "List item background color when pressed",
+            "group": "input"
+          }
+        },
+        "text-color": {
+          "value": "{color.text.1.value}",
+          "darkValue": "{color.primary.text.black.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "meta": {
+            "role": "List item text color when pressed",
+            "group": "input"
+          }
+        }
+      }
+    },
+    "input": {
+      "placeholder": {
+        "text-color": {
+          "value": "{color.neutral.500.value}",
+          "darkValue": "{color.neutral.500.value}",
+          "hcValue": "{color.neutral.300.value}",
+          "meta": {
+            "role": "Placeholder text color",
+            "group": "input"
+          }
+        }
+      },
+      "background-color": {
+        "value": "{color.neutral.50.value}",
+        "darkValue": "{color.neutral.800.value}",
+        "hcValue": "{color.neutral.900.value}",
+        "meta": {
+          "role": "Input field default background color",
+          "group": "input"
+        }
+      },
+      "border-color": {
+        "value": "{color.neutral.300.value}",
+        "darkValue": "{color.neutral.600.value}",
+        "hcValue": "{color.neutral.50.value}",
+        "meta": {
+          "role": "Input field default border color",
+          "group": "input"
+        }
+      },
+      "text-color": {
+        "value": "{color.text.1.value}",
+        "darkValue": "{color.text.1.value}",
+        "hcValue": "{color.text.1.value}",
+        "meta": {
+          "role": "Input field default text color",
+          "group": "input"
+        }
+      },
+      "hover": {
+        "background-color": {
+          "value": "{color.neutral.100.value}",
+          "darkValue": "{color.neutral.700.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "meta": {
+            "role": "Input field hover background color",
+            "group": "input"
+          }
+        },
+        "border-color": {
+          "value": "{color.primary.500.value}",
+          "darkValue": "{color.primary.A200.value}",
+          "hcValue": "{color.accent.500.value}",
+          "meta": {
+            "role": "Input field hover border color",
+            "group": "input"
+          }
+        },
+        "text-color": {
+          "value": "{color.text.1.value}",
+          "darkValue": "{color.text.1.value}",
+          "hcValue": "{color.text.1.value}",
+          "meta": {
+            "role": "Input field hover text color",
+            "group": "input"
+          }
+        }
+      },
+      "active": {
+        "background-color": {
+          "value": "{color.neutral.50.value}",
+          "darkValue": "{color.neutral.800.value}",
+          "hcValue": "{color.neutral.900.value}",
+          "meta": {
+            "role": "Input field active background color",
+            "group": "input"
+          }
+        },
+        "border-color": {
+          "value": "{color.primary.700.value}",
+          "darkValue": "{color.primary.A300.value}",
+          "hcValue": "{color.primary.A100.value}",
+          "meta": {
+            "role": "Input field active border color",
+            "group": "input"
+          }
+        },
+        "text-color": {
+          "value": "{color.text.1.value}",
+          "darkValue": "{color.text.1.value}",
+          "hcValue": "{color.text.1.value}",
+          "meta": {
+            "role": "Input field active text color",
+            "group": "input"
+          }
+        }
+      },
+      "error": {
+        "background-color": {
+          "value": "{color.error.100.value},.2",
+          "darkValue": "{color.neutral.700.value},.2",
+          "hcValue": "{color.neutral.900.value},.2",
+          "meta": {
+            "role": "Input field error background color",
+            "group": "input"
+          }
+        },
+        "border-color": {
+          "value": "{color.error.500.value}",
+          "darkValue": "{color.error.500.value}",
+          "hcValue": "{color.error.400.value}",
+          "meta": {
+            "role": "Input field error border color",
+            "group": "input"
+          }
+        },
+        "text-color": {
+          "value": "{color.text.1.value}",
+          "darkValue": "{color.text.1.value}",
+          "hcValue": "{color.text.1.value}",
+          "meta": {
+            "role": "Input field error text color",
+            "group": "input"
+          }
+        },
+        "hover": {
+          "background-color": {
+            "value": "{color.error.100.value},.2",
+            "darkValue": "{color.neutral.700.value},.2",
+            "hcValue": "{color.neutral.900.value},.2",
+            "meta": {
+              "role": "Input field error hover background color",
+              "group": "input"
+            }
+          },
+          "border-color": {
+            "value": "{color.error.700.value}",
+            "darkValue": "{color.error.100.value}",
+            "hcValue": "{color.error.400.value}",
+            "meta": {
+              "role": "Input field error hover border color",
+              "group": "input"
+            }
+          },
+          "text-color": {
+            "value": "{color.text.1.value}",
+            "darkValue": "{color.text.1.value}",
+            "hcValue": "{color.text.1.value}",
+            "meta": {
+              "role": "Input field error hover text color",
+              "group": "input"
+            }
+          }
+        },
+        "help": {
+          "text-color": {
+            "value": "{color.error.500.value}",
+            "darkValue": "{color.error.100.value}",
+            "hcValue": "{color.error.400.value}",
+            "meta": {
+              "role": "Input field error help text color",
+              "group": "input"
+            }
+          }
+        }
+      }
+    }
+  }
+}
